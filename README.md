@@ -80,7 +80,7 @@ scripts/build-app.sh --build-only   # build Portly.app without installing it
 
 ## Website
 
-The GitHub Pages landing page is built with [Marrow](https://github.com/xchrisbailey/marrow) from `site/`. Preview it with `marrow dev -r site --open`, or build for production with `marrow build -r site --clean --minify --strict`.
+The GitHub Pages landing page is built with [Rubric](https://github.com/xchrisbailey/rubric) from `site/`. Preview it with `rubric dev -r site --open`, or build for production with `rubric build -r site --clean --minify --strict`.
 
 To publish, set **Settings → Pages → Source** to **GitHub Actions**, then push to `main` or manually run **Deploy Site**. The site is served at https://portly.srcery.computer/. The download button resolves the latest release’s DMG, falling back to the releases page if GitHub’s API is unavailable.
 
