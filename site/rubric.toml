@@ -1,0 +1,21 @@
+[site]
+title = "Portly"
+url = "https://portly.srcery.computer/"
+lang = "en"
+description = "See which local dev servers are running and free up their ports in one click. Portly is a small, native macOS menu bar app."
+repo = "https://github.com/xchrisbailey/portly"
+
+[build]
+out_dir = "public"
+minify = false
+drafts = false
+
+[sitemap]
+enabled = true
+path = "/sitemap.xml"
+
+[robots]
+enabled = true
+sitemap = true
+allow = ["/"]
+disallow = []

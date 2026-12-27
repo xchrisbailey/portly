@@ -80,8 +80,8 @@ scripts/build-app.sh --build-only   # build Portly.app without installing it
 
 ## Website
 
-The GitHub Pages landing page lives in `site/`, with no build step or dependencies. Preview it with `python3 -m http.server 8000 --directory site`.
+The GitHub Pages landing page is built with [Rubric](https://github.com/xchrisbailey/rubric) from `site/`. Preview it with `rubric dev -r site --open`, or build for production with `rubric build -r site --clean --minify --strict`.
 
-To publish, set **Settings → Pages → Source** to **GitHub Actions**, then push to `main` or manually run **Deploy landing page**. The site will be at https://xchrisbailey.github.io/portly/. The download button resolves the latest release’s DMG, falling back to the releases page if GitHub’s API is unavailable.
+To publish, set **Settings → Pages → Source** to **GitHub Actions**, then push to `main` or manually run **Deploy Site**. The site is served at https://portly.srcery.computer/. The download button resolves the latest release’s DMG, falling back to the releases page if GitHub’s API is unavailable.
 
 Public downloads require a public repository: GitHub does not expose private release assets to anonymous visitors. If the repository stays private, host the downloads publicly elsewhere and update the download link before publishing.
